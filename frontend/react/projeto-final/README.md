@@ -4,7 +4,7 @@ Aplicação React para pesquisar os personagens da série Rick and Morty: listag
 
 Projeto final da disciplina Desenvolvimento de Interfaces Dinâmicas e Reativas (TECHX - Frontend Faixas Azuis). Cobre os Entregáveis 7 (entrega parcial) e 8 (deploy e documentação).
 
-**Deploy:** LINK_DO_DEPLOY
+**Deploy:** https://multiverso-explorer.vercel.app
 
 ## Prints
 
