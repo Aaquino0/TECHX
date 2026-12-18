@@ -12,7 +12,6 @@ function Sobre() {
       <h2 className="mt-10 text-xl font-semibold">Formação</h2>
       <ul className="mt-3 space-y-2">
         <li>Análise e Desenvolvimento de Sistemas, TechX, Universidade Ceuma (2026 a 2028)</li>
-        <li>Engenharia de Computação, UFMA (2025 a 2028)</li>
       </ul>
 
       <h2 className="mt-10 text-xl font-semibold">Destaques</h2>
